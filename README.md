@@ -23,7 +23,7 @@ I decided to make it public if other people are interested.
 
 ### JAR file:
 
-1. Download the jar file [here](https://github.com/ItsLeMax/DeathBan/releases/latest) inside the
+1. Download the jar file [here](https://github.com/ItsLeMax/ILMLib/releases/latest) inside the
    `Assets` dropdown by clicking on the *.jar file.\
    <img width="259" height="112" alt="download" src="https://github.com/user-attachments/assets/658a8556-c37d-40b7-aedb-5d1e0f8ec60a" /><br>
 2. Open your IDE (IntelliJ in this example) and navigate to either `File > Project Structure > Global Libraries` or
