@@ -23,8 +23,9 @@ I decided to make it public if other people are interested.
 
 ### JAR file:
 
-1. Download the latest jar file [here](https://github.com/ItsLeMax/ILMLib/releases/latest).\
-   ![1 0 0-download](https://github.com/user-attachments/assets/67d8dd0e-159c-4439-a517-07217bb8c2a6)
+1. Download the jar file [here](https://github.com/ItsLeMax/DeathBan/releases/latest) inside the
+   `Assets` dropdown by clicking on the *.jar file.\
+   <img width="259" height="112" alt="download" src="https://github.com/user-attachments/assets/658a8556-c37d-40b7-aedb-5d1e0f8ec60a" /><br>
 2. Open your IDE (IntelliJ in this example) and navigate to either `File > Project Structure > Global Libraries` or
    inside your project alone to `Libraries`.\
    ![1 0 0-project_structure](https://github.com/user-attachments/assets/2e0169b9-df05-4503-a7ec-4ab9185cfa03)
